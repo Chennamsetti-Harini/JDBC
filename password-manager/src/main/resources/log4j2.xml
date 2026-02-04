@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="OFF">
+
+    <Appenders>
+
+        <Console name="Console">
+            <PatternLayout pattern="%msg%n"/>
+        </Console>
+
+        <File name="FileLogger" fileName="logs/app.log">
+            <PatternLayout pattern="%d %-5level %c - %msg%n"/>
+        </File>
+
+    </Appenders>
+
+    <Loggers>
+
+        <Logger name="org.example.config.DBConnection" level="off"/>
+        <Logger name="org.example.dao" level="off"/>
+
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Root>
+
+    </Loggers>
+</Configuration>

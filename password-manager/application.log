@@ -1,0 +1,28 @@
+Jan 21, 2026 3:22:14 PM org.example.service.AuthService register
+INFO: Register attempt for: nikki@gmail.com
+Jan 21, 2026 3:22:14 PM org.example.dao.UserDao register
+INFO: User registered: nikki@gmail.com
+Jan 21, 2026 3:28:09 PM org.example.service.AuthService login
+INFO: Login attempt for: nikki@gmail.com
+Jan 21, 2026 3:28:09 PM org.example.dao.UserDao login
+INFO: Login successful: nikki@gmail.com
+Jan 21, 2026 3:47:23 PM org.example.dao.UserDao login
+WARNING: Login failed, email not found: test1@example.com
+Jan 21, 2026 3:47:23 PM org.example.dao.UserDao register
+INFO: User registered: test1@example.com
+Jan 21, 2026 3:51:03 PM org.example.dao.UserDao login
+INFO: Login successful: test1@example.com
+Jan 21, 2026 3:51:03 PM org.example.dao.UserDao register
+WARNING: Email already exists: test1@example.com
+Jan 21, 2026 3:54:23 PM org.example.dao.UserDao register
+INFO: User registered: login_test@example.com
+Jan 21, 2026 3:54:23 PM org.example.dao.UserDao login
+INFO: Login successful: login_test@example.com
+Jan 21, 2026 3:54:23 PM org.example.dao.UserDao login
+INFO: Login successful: test1@example.com
+Jan 21, 2026 3:54:24 PM org.example.dao.UserDao register
+WARNING: Email already exists: test1@example.com
+Jan 21, 2026 3:54:57 PM org.example.dao.UserDao register
+WARNING: Email already exists: test1@example.com
+Jan 21, 2026 3:55:51 PM org.example.dao.UserDao register
+WARNING: Email already exists: test1@example.com

@@ -1,0 +1,1046 @@
+2026-01-24 13:06:01,899 INFO  org.example.Main - Password Manager application started
+2026-01-24 13:06:15,463 INFO  org.example.Main - Guest selected Register
+2026-01-24 13:06:56,173 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:06:56,872 WARN  org.example.service.UserService - Duplicate registration attempt: harini@gmail.com
+2026-01-24 13:06:56,872 WARN  org.example.controller.UserController - Registration failed for: harini@gmail.com
+2026-01-24 13:07:17,479 INFO  org.example.Main - Guest selected Register
+2026-01-24 13:07:51,586 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:07:51,638 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:07:51,689 INFO  org.example.dao.UserDao - User created: id=22, email=harinich@gmail.com
+2026-01-24 13:07:51,690 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:07:51,724 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=22, action=REGISTER
+2026-01-24 13:07:51,726 INFO  org.example.service.UserService - User registered successfully: harinich@gmail.com
+2026-01-24 13:07:51,727 INFO  org.example.controller.UserController - New user registered: harinich@gmail.com
+2026-01-24 13:08:14,411 INFO  org.example.Main - Guest selected Login
+2026-01-24 13:08:38,943 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:08:38,979 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:08:39,008 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=22, status=FAIL
+2026-01-24 13:08:39,009 WARN  org.example.service.AuthService - Login failed for user: harinich@gmail.com
+2026-01-24 13:08:39,009 WARN  org.example.controller.AuthController - Login failed for user: harinich@gmail.com
+2026-01-24 13:08:48,222 INFO  org.example.Main - Guest selected Login
+2026-01-24 13:09:02,090 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:09:02,123 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:09:02,165 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=22, status=SUCCESS
+2026-01-24 13:09:02,166 INFO  org.example.service.AuthService - Login success for user: harinich@gmail.com
+2026-01-24 13:09:02,167 INFO  org.example.controller.AuthController - Login success for user: harinich@gmail.com
+2026-01-24 13:09:13,123 INFO  org.example.Main - User logged out: harinich@gmail.com
+2026-01-24 13:09:13,124 INFO  org.example.service.AuthService - User logged out: harinich@gmail.com
+2026-01-24 13:09:13,124 INFO  org.example.controller.AuthController - User logged out
+2026-01-24 13:09:15,680 INFO  org.example.Main - Application exited
+2026-01-24 13:58:59,971 INFO  org.example.Main - Password Manager application started
+2026-01-24 13:59:03,716 INFO  org.example.Main - Guest selected Register
+2026-01-24 13:59:31,027 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 13:59:31,718 WARN  org.example.service.UserService - Duplicate registration attempt: ravi@gmail.com
+2026-01-24 13:59:31,718 WARN  org.example.controller.UserController - Registration failed for: ravi@gmail.com
+2026-01-24 13:59:33,830 INFO  org.example.Main - Guest selected Login
+2026-01-24 14:00:51,002 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:00:51,064 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:00:51,146 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=12, status=FAIL
+2026-01-24 14:00:51,148 WARN  org.example.service.AuthService - Login failed for user: ravi@gmail.com
+2026-01-24 14:00:51,148 WARN  org.example.controller.AuthController - Login failed for user: ravi@gmail.com
+2026-01-24 14:01:12,485 INFO  org.example.Main - Guest selected Login
+2026-01-24 14:01:36,679 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:01:36,720 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:01:36,750 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=12, status=FAIL
+2026-01-24 14:01:36,750 WARN  org.example.service.AuthService - Login failed for user: ravi@gmail.com
+2026-01-24 14:01:36,751 WARN  org.example.controller.AuthController - Login failed for user: ravi@gmail.com
+2026-01-24 14:09:42,477 INFO  org.example.Main - Application exited
+2026-01-24 14:09:53,493 INFO  org.example.Main - Password Manager application started
+2026-01-24 14:09:57,104 INFO  org.example.Main - Guest selected Register
+2026-01-24 14:10:16,067 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:10:16,610 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:10:16,673 INFO  org.example.dao.UserDao - User created: id=23, email=kishore@gmail.com
+2026-01-24 14:10:16,674 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:10:16,711 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=23, action=REGISTER
+2026-01-24 14:10:16,712 INFO  org.example.service.UserService - User registered successfully: kishore@gmail.com
+2026-01-24 14:10:16,713 INFO  org.example.controller.UserController - New user registered: kishore@gmail.com
+2026-01-24 14:10:19,424 INFO  org.example.Main - Guest selected Login
+2026-01-24 14:10:36,250 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:10:36,284 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:10:36,313 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=23, status=SUCCESS
+2026-01-24 14:10:36,314 INFO  org.example.service.AuthService - Login success for user: kishore@gmail.com
+2026-01-24 14:10:36,315 INFO  org.example.controller.AuthController - Login success for user: kishore@gmail.com
+2026-01-24 14:11:17,254 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:11:17,295 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=23, account=insta
+2026-01-24 14:11:17,298 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:11:17,324 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=23, action=ADD_PASSWORD
+2026-01-24 14:11:17,324 INFO  org.example.service.PasswordService - Password added: userId=23, account=insta
+2026-01-24 14:11:17,325 INFO  org.example.controller.PasswordController - Password added for user 23 (insta)
+2026-01-24 14:11:37,934 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:11:37,994 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=23, account=fb
+2026-01-24 14:11:37,994 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:11:38,020 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=23, action=ADD_PASSWORD
+2026-01-24 14:11:38,021 INFO  org.example.service.PasswordService - Password added: userId=23, account=fb
+2026-01-24 14:11:38,021 INFO  org.example.controller.PasswordController - Password added for user 23 (fb)
+2026-01-24 14:11:41,982 INFO  org.example.service.PasswordService - View passwords: userId=23
+2026-01-24 14:11:41,982 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:11:42,025 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=23
+2026-01-24 14:11:42,026 INFO  org.example.controller.PasswordController - Viewed passwords for user 23
+2026-01-24 14:11:54,789 INFO  org.example.service.PasswordService - View passwords: userId=23
+2026-01-24 14:11:54,789 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:11:54,825 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=23
+2026-01-24 14:11:54,827 INFO  org.example.controller.PasswordController - Viewed passwords for user 23
+2026-01-24 14:12:02,849 INFO  org.example.service.PasswordService - Password search: userId=23, keyword=fb
+2026-01-24 14:12:02,850 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:12:02,894 INFO  org.example.dao.PasswordEntryDao - Password search: userId=23, keyword=fb
+2026-01-24 14:12:02,896 INFO  org.example.controller.PasswordController - Password search for user 23 keyword=fb
+2026-01-24 14:12:20,338 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:12:20,380 INFO  org.example.dao.PasswordEntryDao - Password entry updated: id=1
+2026-01-24 14:12:20,383 INFO  org.example.service.PasswordService - Password updated: id=1
+2026-01-24 14:12:20,383 INFO  org.example.controller.PasswordController - Password updated, id=1
+2026-01-24 14:12:33,240 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:12:33,273 INFO  org.example.dao.PasswordEntryDao - Password entry deleted: id=1
+2026-01-24 14:12:33,274 INFO  org.example.service.PasswordService - Password deleted: id=1
+2026-01-24 14:12:33,274 INFO  org.example.controller.PasswordController - Password deleted, id=1
+2026-01-24 14:12:36,536 INFO  org.example.service.PasswordService - View passwords: userId=23
+2026-01-24 14:12:36,537 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:12:36,565 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=23
+2026-01-24 14:12:36,567 INFO  org.example.controller.PasswordController - Viewed passwords for user 23
+2026-01-24 14:13:03,127 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:03,160 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:03,185 INFO  org.example.dao.UserDao - User profile updated: id=23
+2026-01-24 14:13:03,186 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:03,204 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=23, action=UPDATE_PROFILE
+2026-01-24 14:13:03,204 INFO  org.example.service.UserService - Profile updated for userId=23
+2026-01-24 14:13:03,204 INFO  org.example.controller.UserController - Profile updated for user 23
+2026-01-24 14:13:08,572 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-24 14:13:08,573 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:08,609 INFO  org.example.dao.SecurityQuestionDao - Fetched 5 security questions
+2026-01-24 14:13:11,767 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:11,804 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=23, questionId=3
+2026-01-24 14:13:11,806 INFO  org.example.service.SecurityService - Security answer saved: userId=23, questionId=3
+2026-01-24 14:13:15,041 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:15,069 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=23, questionId=2
+2026-01-24 14:13:15,069 INFO  org.example.service.SecurityService - Security answer saved: userId=23, questionId=2
+2026-01-24 14:13:20,916 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:20,946 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=23, questionId=4
+2026-01-24 14:13:20,947 INFO  org.example.service.SecurityService - Security answer saved: userId=23, questionId=4
+2026-01-24 14:13:26,118 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:26,146 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=23, questionId=1
+2026-01-24 14:13:26,147 INFO  org.example.service.SecurityService - Security answer saved: userId=23, questionId=1
+2026-01-24 14:13:31,225 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:31,250 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=23, questionId=5
+2026-01-24 14:13:31,251 INFO  org.example.service.SecurityService - Security answer saved: userId=23, questionId=5
+2026-01-24 14:13:31,252 INFO  org.example.controller.SecurityController - Security questions setup for userId=23
+2026-01-24 14:13:35,084 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:35,130 INFO  org.example.dao.VerificationCodeDao - OTP saved: userId=23, expiresAt=2026-01-24 14:18:35.084
+2026-01-24 14:13:35,131 INFO  org.example.service.VerificationService - OTP generated for userId=23, expiresAt=2026-01-24 14:18:35.084
+2026-01-24 14:13:35,131 INFO  org.example.controller.VerificationController - OTP generated for user 23
+2026-01-24 14:13:41,085 INFO  org.example.Main - User logged out: kishore@gmail.com
+2026-01-24 14:13:41,085 INFO  org.example.service.AuthService - User logged out: kishore@gmail.com
+2026-01-24 14:13:41,086 INFO  org.example.controller.AuthController - User logged out
+2026-01-24 14:13:43,440 INFO  org.example.Main - Guest selected Forgot Password
+2026-01-24 14:13:55,061 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:55,086 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-24 14:13:55,086 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:13:55,108 INFO  org.example.dao.SecurityQuestionDao - Fetched 5 security questions
+2026-01-24 14:14:12,996 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:13,025 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=23, questionId=3, result=true
+2026-01-24 14:14:13,027 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:13,050 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=23, questionId=2, result=true
+2026-01-24 14:14:13,052 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:13,067 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=23, questionId=4, result=true
+2026-01-24 14:14:13,068 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:13,081 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=23, questionId=1, result=true
+2026-01-24 14:14:13,082 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:13,095 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=23, questionId=5, result=true
+2026-01-24 14:14:13,096 INFO  org.example.service.SecurityService - Security answer verification for userId=23 result=true
+2026-01-24 14:14:13,096 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:13,115 INFO  org.example.dao.VerificationCodeDao - OTP saved: userId=23, expiresAt=2026-01-24 14:19:13.096
+2026-01-24 14:14:13,115 INFO  org.example.service.VerificationService - OTP generated for userId=23, expiresAt=2026-01-24 14:19:13.096
+2026-01-24 14:14:13,116 INFO  org.example.service.SecurityService - OTP generated for userId=23
+2026-01-24 14:14:21,212 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:21,242 INFO  org.example.dao.VerificationCodeDao - OTP verify: userId=23, result=true
+2026-01-24 14:14:21,242 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:21,272 INFO  org.example.dao.VerificationCodeDao - OTP marked as used: userId=23
+2026-01-24 14:14:21,273 INFO  org.example.service.VerificationService - OTP verified successfully for userId=23
+2026-01-24 14:14:21,273 INFO  org.example.service.SecurityService - OTP verification for userId=23 result=true
+2026-01-24 14:14:27,898 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:27,925 INFO  org.example.dao.UserDao - Master password updated for userId=23
+2026-01-24 14:14:27,926 INFO  org.example.service.SecurityService - Password reset successful for userId=23
+2026-01-24 14:14:27,926 INFO  org.example.controller.SecurityController - Account recovered for kishore1@gmail.com
+2026-01-24 14:14:33,623 INFO  org.example.Main - Guest selected Login
+2026-01-24 14:14:46,800 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:46,821 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:46,849 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=23, status=SUCCESS
+2026-01-24 14:14:46,850 INFO  org.example.service.AuthService - Login success for user: kishore1@gmail.com
+2026-01-24 14:14:46,850 INFO  org.example.controller.AuthController - Login success for user: kishore1@gmail.com
+2026-01-24 14:14:51,465 INFO  org.example.service.PasswordService - View passwords: userId=23
+2026-01-24 14:14:51,465 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:14:51,490 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=23
+2026-01-24 14:14:51,491 INFO  org.example.controller.PasswordController - Viewed passwords for user 23
+2026-01-24 14:14:59,102 INFO  org.example.Main - User logged out: kishore1@gmail.com
+2026-01-24 14:14:59,103 INFO  org.example.service.AuthService - User logged out: kishore1@gmail.com
+2026-01-24 14:14:59,103 INFO  org.example.controller.AuthController - User logged out
+2026-01-24 14:15:00,804 INFO  org.example.Main - Application exited
+2026-01-24 14:17:58,761 INFO  org.example.Main - Password Manager application started
+2026-01-24 14:18:05,874 INFO  org.example.Main - Guest selected Login
+2026-01-24 14:18:19,742 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:18:20,381 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:18:20,428 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=23, status=SUCCESS
+2026-01-24 14:18:20,428 INFO  org.example.service.AuthService - Login success for user: kishore1@gmail.com
+2026-01-24 14:18:20,428 INFO  org.example.controller.AuthController - Login success for user: kishore1@gmail.com
+2026-01-24 14:18:24,470 INFO  org.example.service.PasswordService - View passwords: userId=23
+2026-01-24 14:18:24,470 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:18:24,518 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=23
+2026-01-24 14:18:38,058 INFO  org.example.service.PasswordService - Password search: userId=23, keyword=fb
+2026-01-24 14:18:38,058 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:18:38,105 INFO  org.example.dao.PasswordEntryDao - Password search: userId=23, keyword=fb
+2026-01-24 14:18:46,574 INFO  org.example.Main - User logged out: kishore1@gmail.com
+2026-01-24 14:18:46,574 INFO  org.example.service.AuthService - User logged out: kishore1@gmail.com
+2026-01-24 14:18:46,574 INFO  org.example.controller.AuthController - User logged out
+2026-01-24 14:18:49,856 INFO  org.example.Main - Application exited
+2026-01-24 14:32:07,340 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:07,970 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=1, account=github
+2026-01-24 14:32:07,972 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,010 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=1
+2026-01-24 14:32:08,039 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,072 INFO  org.example.dao.PasswordEntryDao - Password search: userId=1, keyword=git
+2026-01-24 14:32:08,084 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,123 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=1, questionId=1
+2026-01-24 14:32:08,127 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,169 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=1, questionId=1, result=true
+2026-01-24 14:32:08,183 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,219 INFO  org.example.dao.SecurityQuestionDao - Fetched 5 security questions
+2026-01-24 14:32:08,228 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,254 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=1, status=SUCCESS
+2026-01-24 14:32:08,262 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,309 INFO  org.example.dao.VerificationCodeDao - OTP saved: userId=1, expiresAt=2026-01-24 14:33:08.262
+2026-01-24 14:32:08,313 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,338 INFO  org.example.dao.VerificationCodeDao - OTP verify: userId=1, result=true
+2026-01-24 14:32:08,338 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,363 INFO  org.example.dao.VerificationCodeDao - OTP marked as used: userId=1
+2026-01-24 14:32:08,363 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,389 INFO  org.example.dao.VerificationCodeDao - OTP verify: userId=1, result=false
+2026-01-24 14:32:08,395 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,414 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=1, action=TEST
+2026-01-24 14:32:08,428 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,457 INFO  org.example.dao.UserDao - User created: id=24, email=dao_test@gmail.com
+2026-01-24 14:32:08,457 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,487 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,512 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-24 14:32:08,530 INFO  org.example.dao.UserDao - Master password updated for userId=24
+2026-01-25 16:43:36,693 INFO  org.example.Main - Password Manager application started
+2026-01-25 16:43:44,933 INFO  org.example.Main - Guest selected Register
+2026-01-25 16:44:03,705 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 16:44:04,452 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 16:44:04,509 INFO  org.example.dao.UserDao - User created: id=31, email=nivi@gmail.com
+2026-01-25 16:44:04,516 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 16:44:04,548 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=31, action=REGISTER
+2026-01-25 16:44:04,557 INFO  org.example.service.UserService - User registered successfully: nivi@gmail.com
+2026-01-25 16:44:04,557 INFO  org.example.controller.UserController - New user registered: nivi@gmail.com
+2026-01-25 16:44:07,705 INFO  org.example.Main - Guest selected Login
+2026-01-25 16:44:22,214 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 16:44:22,256 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 16:44:22,298 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=31, status=SUCCESS
+2026-01-25 16:44:22,302 INFO  org.example.service.AuthService - Login success for user: nivi@gmail.com
+2026-01-25 16:44:22,302 INFO  org.example.controller.AuthController - Login success for user: nivi@gmail.com
+2026-01-25 16:50:15,011 WARN  org.example.Main - Invalid user menu choice: 0
+2026-01-25 16:50:18,509 INFO  org.example.Main - User logged out: nivi@gmail.com
+2026-01-25 16:50:18,510 INFO  org.example.service.AuthService - User logged out: nivi@gmail.com
+2026-01-25 16:50:18,510 INFO  org.example.controller.AuthController - User logged out
+2026-01-25 16:50:20,346 INFO  org.example.Main - Application exited
+2026-01-25 17:00:53,732 INFO  org.example.Main - Password Manager application started
+2026-01-25 17:00:56,726 INFO  org.example.Main - Guest selected Register
+2026-01-25 17:01:25,887 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:01:26,457 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:01:26,503 INFO  org.example.dao.UserDao - User created: id=32, email=vasudha@gmail.com
+2026-01-25 17:01:26,504 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:01:26,533 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=32, action=REGISTER
+2026-01-25 17:01:26,533 INFO  org.example.service.UserService - User registered successfully: vasudha@gmail.com
+2026-01-25 17:01:26,534 INFO  org.example.controller.UserController - New user registered: vasudha@gmail.com
+2026-01-25 17:01:29,575 INFO  org.example.Main - Guest selected Login
+2026-01-25 17:01:46,287 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:01:46,319 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:01:46,355 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=32, status=SUCCESS
+2026-01-25 17:01:46,356 INFO  org.example.service.AuthService - Login success for user: vasudha@gmail.com
+2026-01-25 17:01:46,356 INFO  org.example.controller.AuthController - Login success for user: vasudha@gmail.com
+2026-01-25 17:04:16,276 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:04:16,315 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=32, account=google
+2026-01-25 17:04:16,316 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:04:16,340 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=32, action=ADD_PASSWORD
+2026-01-25 17:04:16,341 INFO  org.example.service.PasswordService - Password added: userId=32, account=google
+2026-01-25 17:04:39,273 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:04:39,308 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=32, account=netflix
+2026-01-25 17:04:39,309 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:04:39,331 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=32, action=ADD_PASSWORD
+2026-01-25 17:04:39,331 INFO  org.example.service.PasswordService - Password added: userId=32, account=netflix
+2026-01-25 17:04:46,243 INFO  org.example.service.PasswordService - View passwords: userId=32
+2026-01-25 17:04:46,243 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:04:46,285 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=32
+2026-01-25 17:05:32,343 INFO  org.example.service.PasswordService - Password search: userId=32, keyword=netflix
+2026-01-25 17:05:32,344 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:05:32,377 INFO  org.example.dao.PasswordEntryDao - Password search: userId=32, keyword=netflix
+2026-01-25 17:05:56,073 WARN  org.example.service.PasswordService - Weak password update attempt: id=1
+2026-01-25 17:06:13,713 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-25 17:06:13,713 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:06:13,739 INFO  org.example.dao.SecurityQuestionDao - Fetched 5 security questions
+2026-01-25 17:06:20,702 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:06:20,735 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=32, questionId=3
+2026-01-25 17:06:20,736 INFO  org.example.service.SecurityService - Security answer saved: userId=32, questionId=3
+2026-01-25 17:06:24,197 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:06:24,220 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=32, questionId=2
+2026-01-25 17:06:24,220 INFO  org.example.service.SecurityService - Security answer saved: userId=32, questionId=2
+2026-01-25 17:08:05,365 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:08:05,398 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=32, questionId=4
+2026-01-25 17:08:05,400 INFO  org.example.service.SecurityService - Security answer saved: userId=32, questionId=4
+2026-01-25 17:08:09,483 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:08:09,511 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=32, questionId=1
+2026-01-25 17:08:09,512 INFO  org.example.service.SecurityService - Security answer saved: userId=32, questionId=1
+2026-01-25 17:08:15,509 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:08:15,537 INFO  org.example.dao.UserSecurityAnswerDao - Security answer saved/updated: userId=32, questionId=5
+2026-01-25 17:08:15,538 INFO  org.example.service.SecurityService - Security answer saved: userId=32, questionId=5
+2026-01-25 17:08:15,540 INFO  org.example.controller.SecurityController - Security questions setup for userId=32
+2026-01-25 17:08:36,472 INFO  org.example.Main - User logged out: vasudha@gmail.com
+2026-01-25 17:08:36,473 INFO  org.example.service.AuthService - User logged out: vasudha@gmail.com
+2026-01-25 17:08:36,473 INFO  org.example.controller.AuthController - User logged out
+2026-01-25 17:09:30,832 INFO  org.example.Main - Password Manager application started
+2026-01-25 17:09:34,124 INFO  org.example.Main - Guest selected Login
+2026-01-25 17:09:48,129 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:09:48,629 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:09:48,670 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=31, status=FAIL
+2026-01-25 17:09:48,670 WARN  org.example.service.AuthService - Login failed for user: nivi@gmail.com
+2026-01-25 17:09:48,670 WARN  org.example.controller.AuthController - Login failed for user: nivi@gmail.com
+2026-01-25 17:09:58,051 INFO  org.example.Main - Guest selected Forgot Password
+2026-01-25 17:10:07,045 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:07,080 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-25 17:10:07,080 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:07,104 INFO  org.example.dao.SecurityQuestionDao - Fetched 5 security questions
+2026-01-25 17:10:24,435 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:24,474 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=31, questionId=3, result=false
+2026-01-25 17:10:24,476 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:24,499 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=31, questionId=2, result=false
+2026-01-25 17:10:24,499 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:24,524 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=31, questionId=4, result=false
+2026-01-25 17:10:24,526 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:24,549 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=31, questionId=1, result=false
+2026-01-25 17:10:24,549 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:10:24,570 INFO  org.example.dao.UserSecurityAnswerDao - Security answer verify: userId=31, questionId=5, result=false
+2026-01-25 17:10:24,572 INFO  org.example.service.SecurityService - Security answer verification for userId=31 result=false
+2026-01-25 17:10:24,572 WARN  org.example.controller.SecurityController - Security answer verification failed for nivi@gmail.com
+2026-01-25 17:10:34,575 INFO  org.example.Main - Application exited
+2026-01-25 17:10:43,936 INFO  org.example.Main - Password Manager application started
+2026-01-25 17:10:47,483 INFO  org.example.Main - Guest selected Register
+2026-01-25 17:11:14,963 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:11:15,485 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:11:15,539 INFO  org.example.dao.UserDao - User created: id=33, email=nikhil@gmail.com
+2026-01-25 17:11:15,539 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:11:15,570 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=33, action=REGISTER
+2026-01-25 17:11:15,570 INFO  org.example.service.UserService - User registered successfully: nikhil@gmail.com
+2026-01-25 17:11:15,570 INFO  org.example.controller.UserController - New user registered: nikhil@gmail.com
+2026-01-25 17:11:23,586 INFO  org.example.Main - Guest selected Login
+2026-01-25 17:11:45,450 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:11:45,482 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:11:45,514 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=33, status=SUCCESS
+2026-01-25 17:11:45,514 INFO  org.example.service.AuthService - Login success for user: nikhil@gmail.com
+2026-01-25 17:11:45,514 INFO  org.example.controller.AuthController - Login success for user: nikhil@gmail.com
+2026-01-25 17:12:51,620 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:12:51,664 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=33, account=fb
+2026-01-25 17:12:51,666 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:12:51,692 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=33, action=ADD_PASSWORD
+2026-01-25 17:12:51,692 INFO  org.example.service.PasswordService - Password added: userId=33, account=fb
+2026-01-25 17:13:20,376 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:13:20,409 INFO  org.example.dao.PasswordEntryDao - Password entry added: userId=33, account=insta
+2026-01-25 17:13:20,409 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:13:20,428 INFO  org.example.dao.ActivityLogDao - Activity logged: userId=33, action=ADD_PASSWORD
+2026-01-25 17:13:20,428 INFO  org.example.service.PasswordService - Password added: userId=33, account=insta
+2026-01-25 17:13:29,550 INFO  org.example.service.PasswordService - Password search: userId=33, keyword=fb
+2026-01-25 17:13:29,553 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:13:29,577 INFO  org.example.dao.PasswordEntryDao - Password search: userId=33, keyword=fb
+2026-01-25 17:13:50,288 INFO  org.example.service.PasswordService - View passwords: userId=33
+2026-01-25 17:13:50,288 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:13:50,320 INFO  org.example.dao.PasswordEntryDao - Fetched all password entries for userId=33
+2026-01-25 17:14:12,096 INFO  org.example.service.PasswordService - Password search: userId=33, keyword=fb
+2026-01-25 17:14:12,108 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:14:12,137 INFO  org.example.dao.PasswordEntryDao - Password search: userId=33, keyword=fb
+2026-01-25 17:14:22,158 INFO  org.example.controller.LoginHistoryController - === LOGIN HISTORY ===
+2026-01-25 17:14:22,158 INFO  org.example.service.LoginHistoryService - Fetching login history for userId=33
+2026-01-25 17:14:22,158 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:14:22,208 INFO  org.example.dao.LoginHistoryDao - Fetched 1 login records for userId=33
+2026-01-25 17:14:22,208 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-25 17:11:45.0 | 127.0.0.1
+2026-01-25 17:14:29,787 INFO  org.example.controller.ActivityLogController - === ACTIVITY LOG ===
+2026-01-25 17:14:29,796 INFO  org.example.service.ActivityLogService - Fetching activity logs for userId=33
+2026-01-25 17:14:29,796 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:14:29,820 INFO  org.example.dao.ActivityLogDao - Fetched 3 activity logs for userId=33
+2026-01-25 17:14:29,820 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | insta | 2026-01-25 17:13:20.0
+2026-01-25 17:14:29,820 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | fb | 2026-01-25 17:12:51.0
+2026-01-25 17:14:29,820 INFO  org.example.controller.ActivityLogController - REGISTER | New user registered | 2026-01-25 17:11:15.0
+2026-01-25 17:14:37,357 INFO  org.example.Main - User logged out: nikhil@gmail.com
+2026-01-25 17:14:37,359 INFO  org.example.service.AuthService - User logged out: nikhil@gmail.com
+2026-01-25 17:14:37,359 INFO  org.example.controller.AuthController - User logged out
+2026-01-25 17:14:39,920 INFO  org.example.Main - Application exited
+2026-01-25 17:18:14,671 INFO  org.example.Main - Password Manager application started
+2026-01-25 17:18:32,178 INFO  org.example.Main - Guest selected Login
+2026-01-25 17:18:53,779 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:18:54,450 INFO  org.example.config.DBConnection - MySQL Driver loaded successfully
+2026-01-25 17:18:54,498 INFO  org.example.dao.LoginHistoryDao - Login history saved: userId=33, status=SUCCESS
+2026-01-25 17:18:54,500 INFO  org.example.service.AuthService - Login success for user: nikhil@gmail.com
+2026-01-25 17:18:54,500 INFO  org.example.controller.AuthController - Login success for user: nikhil@gmail.com
+2026-01-25 17:23:57,204 INFO  org.example.Main - Password Manager application started
+2026-01-25 17:24:01,219 INFO  org.example.Main - Guest selected Login
+2026-01-25 17:24:12,737 INFO  org.example.service.AuthService - Login success for user: nikhil@gmail.com
+2026-01-25 17:24:12,737 INFO  org.example.controller.AuthController - Login success for user: nikhil@gmail.com
+2026-01-25 17:24:43,136 INFO  org.example.controller.LoginHistoryController - === LOGIN HISTORY ===
+2026-01-25 17:24:43,136 INFO  org.example.service.LoginHistoryService - Fetching login history for userId=33
+2026-01-25 17:24:43,191 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-25 17:24:12.0 | 127.0.0.1
+2026-01-25 17:24:43,191 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-25 17:18:54.0 | 127.0.0.1
+2026-01-25 17:24:43,191 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-25 17:11:45.0 | 127.0.0.1
+2026-01-25 17:24:53,245 INFO  org.example.controller.ActivityLogController - === ACTIVITY LOG ===
+2026-01-25 17:24:53,245 INFO  org.example.service.ActivityLogService - Fetching activity logs for userId=33
+2026-01-25 17:24:53,289 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | insta | 2026-01-25 17:13:20.0
+2026-01-25 17:24:53,289 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | fb | 2026-01-25 17:12:51.0
+2026-01-25 17:24:53,289 INFO  org.example.controller.ActivityLogController - REGISTER | New user registered | 2026-01-25 17:11:15.0
+2026-01-25 17:25:25,886 INFO  org.example.Main - User logged out: nikhil@gmail.com
+2026-01-25 17:25:25,886 INFO  org.example.service.AuthService - User logged out: nikhil@gmail.com
+2026-01-25 17:25:25,886 INFO  org.example.controller.AuthController - User logged out
+2026-01-25 17:25:28,501 INFO  org.example.Main - Application exited
+2026-01-26 11:06:03,498 INFO  org.example.Main - Password Manager application started
+2026-01-26 11:06:08,710 INFO  org.example.Main - Guest selected Register
+2026-01-26 11:06:31,574 INFO  org.example.service.UserService - User registered successfully: srilekha@gmail.com
+2026-01-26 11:06:31,575 INFO  org.example.controller.UserController - New user registered: srilekha@gmail.com
+2026-01-26 11:06:36,723 INFO  org.example.Main - Guest selected Login
+2026-01-26 11:06:53,167 INFO  org.example.service.AuthService - Login success for user: srilekha@gmail.com
+2026-01-26 11:06:53,168 INFO  org.example.controller.AuthController - Login success for user: srilekha@gmail.com
+2026-01-26 11:07:28,392 INFO  org.example.service.PasswordService - Password added: userId=34, account=fb
+2026-01-26 11:08:24,912 INFO  org.example.service.PasswordService - Password added: userId=34, account=srilekha
+2026-01-26 11:08:36,548 INFO  org.example.service.PasswordService - View passwords: userId=34
+2026-01-26 11:08:48,606 INFO  org.example.service.PasswordService - Password search: userId=34, keyword=fb
+2026-01-26 11:09:10,645 INFO  org.example.service.PasswordService - Password updated: id=34
+2026-01-26 11:09:15,113 INFO  org.example.service.PasswordService - View passwords: userId=34
+2026-01-26 11:10:57,324 INFO  org.example.service.PasswordService - Password deleted: id=35
+2026-01-26 15:16:18,090 INFO  org.example.Main - Password Manager application started
+2026-01-26 15:16:37,061 INFO  org.example.Main - Guest selected Register
+2026-01-26 22:25:13,339 INFO  org.example.Main - Password Manager application started
+2026-01-26 22:25:16,461 INFO  org.example.Main - Guest selected Register
+2026-01-26 22:25:40,310 INFO  org.example.service.UserService - User registered successfully: bhagi@gmail.com
+2026-01-26 22:25:40,310 INFO  org.example.controller.UserController - New user registered: bhagi@gmail.com
+2026-01-26 22:25:44,949 INFO  org.example.Main - Guest selected Login
+2026-01-26 22:26:00,143 INFO  org.example.service.AuthService - Login success for user: bhagi@gmail.com
+2026-01-26 22:26:00,146 INFO  org.example.controller.AuthController - Login success for user: bhagi@gmail.com
+2026-01-26 22:26:21,942 INFO  org.example.service.PasswordService - Password added: userId=35, account=fb
+2026-01-26 22:26:40,319 INFO  org.example.service.PasswordService - Password added: userId=35, account=insta
+2026-01-26 22:26:45,076 INFO  org.example.service.PasswordService - View passwords: userId=35
+2026-01-26 22:26:57,016 INFO  org.example.service.PasswordService - Password search: userId=35, keyword=insta
+2026-01-26 22:28:00,602 INFO  org.example.service.PasswordService - Password updated: id=1
+2026-01-26 22:28:05,355 INFO  org.example.service.PasswordService - View passwords: userId=35
+2026-01-26 22:28:49,904 INFO  org.example.service.PasswordService - Password deleted: id=17
+2026-01-26 22:28:52,319 INFO  org.example.service.PasswordService - View passwords: userId=35
+2026-01-26 22:29:12,026 INFO  org.example.service.UserService - Profile updated for userId=35
+2026-01-26 22:29:12,026 INFO  org.example.controller.UserController - Profile updated for user 35
+2026-01-26 22:29:27,576 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-26 22:29:33,442 INFO  org.example.service.SecurityService - Security answer saved: userId=35, questionId=3
+2026-01-26 22:29:40,247 INFO  org.example.service.SecurityService - Security answer saved: userId=35, questionId=2
+2026-01-26 22:29:48,753 INFO  org.example.service.SecurityService - Security answer saved: userId=35, questionId=4
+2026-01-26 22:29:52,894 INFO  org.example.service.SecurityService - Security answer saved: userId=35, questionId=1
+2026-01-26 22:30:02,068 INFO  org.example.service.SecurityService - Security answer saved: userId=35, questionId=5
+2026-01-26 22:30:02,071 INFO  org.example.controller.SecurityController - Security questions setup for userId=35
+2026-01-26 22:30:09,675 INFO  org.example.controller.LoginHistoryController - === LOGIN HISTORY ===
+2026-01-26 22:30:09,678 INFO  org.example.service.LoginHistoryService - Fetching login history for userId=35
+2026-01-26 22:30:09,706 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-26 22:26:00.0 | 127.0.0.1
+2026-01-26 22:30:15,628 INFO  org.example.controller.ActivityLogController - === ACTIVITY LOG ===
+2026-01-26 22:30:15,631 INFO  org.example.service.ActivityLogService - Fetching activity logs for userId=35
+2026-01-26 22:30:15,652 INFO  org.example.controller.ActivityLogController - UPDATE_PROFILE | Profile updated | 2026-01-26 22:29:12.0
+2026-01-26 22:30:15,652 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | insta | 2026-01-26 22:26:40.0
+2026-01-26 22:30:15,652 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | fb | 2026-01-26 22:26:21.0
+2026-01-26 22:30:15,652 INFO  org.example.controller.ActivityLogController - REGISTER | New user registered | 2026-01-26 22:25:40.0
+2026-01-26 22:30:23,007 INFO  org.example.Main - User logged out: bhagi@gmail.com
+2026-01-26 22:30:23,008 INFO  org.example.service.AuthService - User logged out: bhagi@gmail.com
+2026-01-26 22:30:23,008 INFO  org.example.controller.AuthController - User logged out
+2026-01-26 22:30:30,812 INFO  org.example.Main - Guest selected Forgot Password
+2026-01-26 22:30:43,064 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-26 22:30:58,578 INFO  org.example.service.SecurityService - Security answer verification for userId=35 result=true
+2026-01-26 22:30:58,621 INFO  org.example.service.VerificationService - OTP generated for userId=35, expiresAt=2026-01-26 22:35:58.587
+2026-01-26 22:30:58,621 INFO  org.example.service.SecurityService - OTP generated for userId=35
+2026-01-26 22:31:06,893 INFO  org.example.service.VerificationService - OTP verified successfully for userId=35
+2026-01-26 22:31:06,893 INFO  org.example.service.SecurityService - OTP verification for userId=35 result=true
+2026-01-26 22:31:18,339 INFO  org.example.service.SecurityService - Password reset successful for userId=35
+2026-01-26 22:31:18,339 INFO  org.example.controller.SecurityController - Account recovered for Bhagi@gmail.com
+2026-01-26 22:31:21,100 INFO  org.example.Main - Guest selected Login
+2026-01-26 22:31:34,938 INFO  org.example.service.AuthService - Login success for user: Bhagi@gmail.com
+2026-01-26 22:31:34,938 INFO  org.example.controller.AuthController - Login success for user: Bhagi@gmail.com
+2026-01-26 22:31:39,935 INFO  org.example.Main - User logged out: Bhagi@gmail.com
+2026-01-26 22:31:39,935 INFO  org.example.service.AuthService - User logged out: Bhagi@gmail.com
+2026-01-26 22:31:39,935 INFO  org.example.controller.AuthController - User logged out
+2026-01-26 22:31:41,858 INFO  org.example.Main - Application exited
+2026-01-26 22:51:31,243 INFO  org.example.Main - Password Manager application started
+2026-01-26 22:51:34,523 INFO  org.example.Main - Guest selected Register
+2026-01-26 22:51:54,334 INFO  org.example.service.UserService - User registered successfully: renu@gmail.com
+2026-01-26 23:01:03,504 INFO  org.example.Main - Password Manager application started
+2026-01-26 23:01:07,922 INFO  org.example.Main - Guest selected Login
+2026-01-26 23:01:58,008 INFO  org.example.Main - Guest selected Login
+2026-01-26 23:04:06,689 INFO  org.example.Main - Password Manager application started
+2026-01-26 23:04:28,532 INFO  org.example.service.UserService - User registered successfully: harinich87@gmail.com
+2026-01-26 23:08:33,042 INFO  org.example.Main - Password Manager application started
+2026-01-26 23:10:52,653 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-26 23:12:37,212 INFO  org.example.service.SecurityService - Fetching security questions
+2026-01-27 09:15:59,322 INFO  org.example.Main - Password Manager application started
+2026-01-27 09:53:20,386 INFO  org.example.Main - Password Manager application started
+2026-01-27 13:16:04,543 INFO  org.example.controller.UserController - === Register ===
+2026-01-27 13:16:04,548 INFO  org.example.controller.UserController - Name:
+2026-01-27 13:16:07,786 INFO  org.example.controller.UserController - Email:
+2026-01-27 13:16:25,723 INFO  org.example.controller.UserController - Master Password:
+2026-01-27 13:16:31,609 INFO  org.example.controller.UserController - Registration successful!
+2026-01-27 13:16:35,412 INFO  org.example.controller.AuthController - === Login ===
+2026-01-27 13:16:35,412 INFO  org.example.controller.AuthController - Email:
+2026-01-27 13:16:41,735 INFO  org.example.controller.AuthController - Master Password:
+2026-01-27 13:16:48,745 INFO  org.example.controller.AuthController - Login successful!
+2026-01-27 13:16:51,952 INFO  org.example.controller.PasswordController - === Add Password ===
+2026-01-27 13:16:51,953 INFO  org.example.controller.PasswordController - Account Name:
+2026-01-27 13:16:55,981 INFO  org.example.controller.PasswordController - Username:
+2026-01-27 13:16:59,460 INFO  org.example.controller.PasswordController - Password:
+2026-01-27 13:17:07,310 INFO  org.example.controller.PasswordController - Notes:
+2026-01-27 13:17:09,635 INFO  org.example.controller.PasswordController - Password saved.
+2026-01-27 13:17:13,378 INFO  org.example.controller.PasswordController - Enter Master Password:
+2026-01-27 13:17:24,826 INFO  org.example.controller.PasswordController - 32 | fb | sir | Sir@23445
+2026-01-27 13:17:35,591 INFO  org.example.controller.AuthController - Logged out successfully.
+2026-01-27 13:19:17,096 INFO  org.example.Main - Password Manager started
+2026-01-27 13:19:17,100 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 13:19:17,100 INFO  org.example.Main - 1. Register
+2026-01-27 13:19:17,100 INFO  org.example.Main - 2. Login
+2026-01-27 13:19:17,100 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 13:19:17,100 INFO  org.example.Main - 0. Exit
+2026-01-27 13:19:17,100 INFO  org.example.Main - Choose:
+2026-01-27 13:19:19,792 INFO  org.example.controller.UserController - === Register ===
+2026-01-27 13:19:19,792 INFO  org.example.controller.UserController - Name:
+2026-01-27 13:19:22,810 INFO  org.example.controller.UserController - Email:
+2026-01-27 13:19:28,513 INFO  org.example.controller.UserController - Master Password:
+2026-01-27 13:19:34,082 INFO  org.example.controller.UserController - Registration successful!
+2026-01-27 13:19:34,082 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 13:19:34,082 INFO  org.example.Main - 1. Register
+2026-01-27 13:19:34,082 INFO  org.example.Main - 2. Login
+2026-01-27 13:19:34,082 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 13:19:34,082 INFO  org.example.Main - 0. Exit
+2026-01-27 13:19:34,082 INFO  org.example.Main - Choose:
+2026-01-27 13:41:47,683 INFO  org.example.Main - Password Manager started
+2026-01-27 13:41:47,686 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 13:41:47,687 INFO  org.example.Main - 1. Register
+2026-01-27 13:41:47,687 INFO  org.example.Main - 2. Login
+2026-01-27 13:41:47,687 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 13:41:47,687 INFO  org.example.Main - 0. Exit
+2026-01-27 13:41:47,687 INFO  org.example.Main - Choose:
+2026-01-27 13:42:14,162 INFO  org.example.controller.AuthController - === Login ===
+2026-01-27 13:42:14,162 INFO  org.example.controller.AuthController - Email:
+2026-01-27 13:42:22,644 INFO  org.example.controller.AuthController - Master Password:
+2026-01-27 13:42:29,840 INFO  org.example.controller.AuthController - Login successful!
+2026-01-27 13:42:29,840 INFO  org.example.Main - === WELCOME siri ===
+2026-01-27 13:42:29,840 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:42:29,840 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:42:29,840 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:42:29,840 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:42:29,841 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:42:29,841 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:42:29,841 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:42:29,841 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:42:29,841 INFO  org.example.Main - 9. Logout
+2026-01-27 13:42:29,841 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:42:29,841 INFO  org.example.Main - 11. View Activity Log
+2026-01-27 13:42:29,841 INFO  org.example.Main - Choose:
+2026-01-27 13:44:23,199 INFO  org.example.Main - Password Manager started
+2026-01-27 13:44:23,203 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 13:44:23,204 INFO  org.example.Main - 1. Register
+2026-01-27 13:44:23,204 INFO  org.example.Main - 2. Login
+2026-01-27 13:44:23,204 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 13:44:23,204 INFO  org.example.Main - 0. Exit
+2026-01-27 13:44:23,204 INFO  org.example.Main - Choose:
+2026-01-27 13:44:26,179 INFO  org.example.controller.AuthController - === Login ===
+2026-01-27 13:44:26,179 INFO  org.example.controller.AuthController - Email:
+2026-01-27 13:44:40,399 INFO  org.example.controller.AuthController - Master Password:
+2026-01-27 13:44:46,038 INFO  org.example.controller.AuthController - Login successful!
+2026-01-27 13:44:46,038 INFO  org.example.Main - === WELCOME sir ===
+2026-01-27 13:44:46,038 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:44:46,039 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:44:46,039 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:44:46,039 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:44:46,039 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:44:46,039 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:44:46,039 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:44:46,039 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:44:46,039 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 13:44:46,039 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:44:46,039 INFO  org.example.Main - 11. Log Out
+2026-01-27 13:44:46,039 INFO  org.example.Main - Choose:
+2026-01-27 13:44:50,482 INFO  org.example.controller.AuthController - Logged out successfully.
+2026-01-27 13:44:50,482 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 13:44:50,482 INFO  org.example.Main - 1. Register
+2026-01-27 13:44:50,482 INFO  org.example.Main - 2. Login
+2026-01-27 13:44:50,482 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 13:44:50,483 INFO  org.example.Main - 0. Exit
+2026-01-27 13:44:50,483 INFO  org.example.Main - Choose:
+2026-01-27 13:44:59,771 INFO  org.example.controller.AuthController - === Login ===
+2026-01-27 13:44:59,771 INFO  org.example.controller.AuthController - Email:
+2026-01-27 13:45:07,457 INFO  org.example.controller.AuthController - Master Password:
+2026-01-27 13:45:14,668 INFO  org.example.controller.AuthController - Login successful!
+2026-01-27 13:45:14,668 INFO  org.example.Main - === WELCOME sir ===
+2026-01-27 13:45:14,668 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:45:14,668 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:45:14,668 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:45:14,669 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:45:14,669 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:45:14,669 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:45:14,669 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:45:14,669 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:45:14,669 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 13:45:14,669 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:45:14,669 INFO  org.example.Main - 11. Log Out
+2026-01-27 13:45:14,669 INFO  org.example.Main - Choose:
+2026-01-27 13:45:20,147 INFO  org.example.controller.ActivityLogController - === ACTIVITY LOG ===
+2026-01-27 13:45:20,184 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | fb | 2026-01-27 13:17:09.0
+2026-01-27 13:45:20,184 INFO  org.example.controller.ActivityLogController - REGISTER | New user registered | 2026-01-27 13:16:31.0
+2026-01-27 13:45:20,184 INFO  org.example.Main - === WELCOME sir ===
+2026-01-27 13:45:20,185 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:45:20,185 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:45:20,185 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:45:20,185 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:45:20,185 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:45:20,185 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:45:20,185 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:45:20,185 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:45:20,185 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 13:45:20,185 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:45:20,185 INFO  org.example.Main - 11. Log Out
+2026-01-27 13:45:20,185 INFO  org.example.Main - Choose:
+2026-01-27 13:45:27,082 INFO  org.example.controller.LoginHistoryController - === LOGIN HISTORY ===
+2026-01-27 13:45:27,106 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-27 13:45:14.0 | 127.0.0.1
+2026-01-27 13:45:27,106 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-27 13:44:46.0 | 127.0.0.1
+2026-01-27 13:45:27,106 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-27 13:16:48.0 | 127.0.0.1
+2026-01-27 13:45:27,106 INFO  org.example.Main - === WELCOME sir ===
+2026-01-27 13:45:27,106 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:45:27,106 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:45:27,106 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:45:27,106 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:45:27,106 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:45:27,106 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:45:27,106 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:45:27,106 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:45:27,106 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 13:45:27,106 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:45:27,106 INFO  org.example.Main - 11. Log Out
+2026-01-27 13:45:27,107 INFO  org.example.Main - Choose:
+2026-01-27 13:45:52,512 INFO  org.example.controller.PasswordController - Enter Master Password:
+2026-01-27 13:46:16,280 WARN  org.example.controller.PasswordController - Invalid master password. Access denied.
+2026-01-27 13:46:16,280 INFO  org.example.Main - === WELCOME sir ===
+2026-01-27 13:46:16,280 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:46:16,280 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:46:16,280 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:46:16,280 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:46:16,280 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:46:16,280 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:46:16,280 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:46:16,280 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:46:16,280 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 13:46:16,280 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:46:16,280 INFO  org.example.Main - 11. Log Out
+2026-01-27 13:46:16,280 INFO  org.example.Main - Choose:
+2026-01-27 13:46:38,206 INFO  org.example.controller.PasswordController - Enter Master Password:
+2026-01-27 13:46:44,112 INFO  org.example.controller.PasswordController - 32 | fb | sir | Sir@23445
+2026-01-27 13:46:44,112 INFO  org.example.Main - === WELCOME sir ===
+2026-01-27 13:46:44,112 INFO  org.example.Main - 1. Add Password
+2026-01-27 13:46:44,112 INFO  org.example.Main - 2. View Passwords
+2026-01-27 13:46:44,112 INFO  org.example.Main - 3. Search Password
+2026-01-27 13:46:44,112 INFO  org.example.Main - 4. Update Password
+2026-01-27 13:46:44,112 INFO  org.example.Main - 5. Delete Password
+2026-01-27 13:46:44,112 INFO  org.example.Main - 6. Update Profile
+2026-01-27 13:46:44,112 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 13:46:44,112 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 13:46:44,112 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 13:46:44,112 INFO  org.example.Main - 10. View Login History
+2026-01-27 13:46:44,112 INFO  org.example.Main - 11. Log Out
+2026-01-27 13:46:44,112 INFO  org.example.Main - Choose:
+2026-01-27 18:40:44,237 INFO  org.example.Main - Password Manager started
+2026-01-27 18:40:44,242 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 18:40:44,242 INFO  org.example.Main - 1. Register
+2026-01-27 18:40:44,243 INFO  org.example.Main - 2. Login
+2026-01-27 18:40:44,243 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 18:40:44,243 INFO  org.example.Main - 0. Exit
+2026-01-27 18:40:44,243 INFO  org.example.Main - Choose:
+2026-01-27 18:40:48,184 INFO  org.example.controller.UserController - === Register ===
+2026-01-27 18:40:48,184 INFO  org.example.controller.UserController - Name:
+2026-01-27 18:40:54,806 INFO  org.example.controller.UserController - Email:
+2026-01-27 18:41:00,998 INFO  org.example.controller.UserController - Master Password:
+2026-01-27 18:41:06,597 INFO  org.example.controller.UserController - Registration successful!
+2026-01-27 18:41:06,598 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 18:41:06,598 INFO  org.example.Main - 1. Register
+2026-01-27 18:41:06,598 INFO  org.example.Main - 2. Login
+2026-01-27 18:41:06,598 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 18:41:06,598 INFO  org.example.Main - 0. Exit
+2026-01-27 18:41:06,598 INFO  org.example.Main - Choose:
+2026-01-27 18:41:09,280 INFO  org.example.controller.AuthController - === Login ===
+2026-01-27 18:41:09,280 INFO  org.example.controller.AuthController - Email:
+2026-01-27 18:41:18,064 INFO  org.example.controller.AuthController - Master Password:
+2026-01-27 18:41:22,906 INFO  org.example.controller.AuthController - Login successful!
+2026-01-27 18:41:22,906 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:41:22,907 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:41:22,907 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:41:22,907 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:41:22,907 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:41:22,907 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:41:22,907 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:41:22,907 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:41:22,907 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:41:22,907 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:41:22,907 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:41:22,907 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:41:22,908 INFO  org.example.Main - Choose:
+2026-01-27 18:41:25,423 INFO  org.example.controller.PasswordController - === Add Password ===
+2026-01-27 18:41:25,423 INFO  org.example.controller.PasswordController - Account Name:
+2026-01-27 18:41:27,976 INFO  org.example.controller.PasswordController - Username:
+2026-01-27 18:41:33,215 INFO  org.example.controller.PasswordController - Password:
+2026-01-27 18:41:41,107 INFO  org.example.controller.PasswordController - Notes:
+2026-01-27 18:41:43,427 INFO  org.example.controller.PasswordController - Password saved.
+2026-01-27 18:41:43,427 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:41:43,427 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:41:43,428 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:41:43,428 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:41:43,428 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:41:43,428 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:41:43,428 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:41:43,428 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:41:43,428 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:41:43,428 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:41:43,428 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:41:43,428 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:41:43,428 INFO  org.example.Main - Choose:
+2026-01-27 18:41:45,254 INFO  org.example.controller.PasswordController - === Add Password ===
+2026-01-27 18:41:45,254 INFO  org.example.controller.PasswordController - Account Name:
+2026-01-27 18:41:47,863 INFO  org.example.controller.PasswordController - Username:
+2026-01-27 18:41:50,804 INFO  org.example.controller.PasswordController - Password:
+2026-01-27 18:41:57,782 INFO  org.example.controller.PasswordController - Notes:
+2026-01-27 18:41:59,988 INFO  org.example.controller.PasswordController - Password saved.
+2026-01-27 18:41:59,988 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:41:59,988 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:41:59,988 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:41:59,988 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:41:59,988 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:41:59,988 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:41:59,988 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:41:59,988 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:41:59,989 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:41:59,989 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:41:59,989 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:41:59,989 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:41:59,989 INFO  org.example.Main - Choose:
+2026-01-27 18:42:01,836 INFO  org.example.controller.PasswordController - === Add Password ===
+2026-01-27 18:42:01,836 INFO  org.example.controller.PasswordController - Account Name:
+2026-01-27 18:42:04,369 INFO  org.example.controller.PasswordController - Username:
+2026-01-27 18:42:08,655 INFO  org.example.controller.PasswordController - Password:
+2026-01-27 18:42:13,138 INFO  org.example.controller.PasswordController - Notes:
+2026-01-27 18:42:15,097 INFO  org.example.controller.PasswordController - Password saved.
+2026-01-27 18:42:15,097 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:42:15,097 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:42:15,097 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:42:15,097 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:42:15,097 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:42:15,097 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:42:15,097 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:42:15,097 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:42:15,098 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:42:15,098 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:42:15,098 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:42:15,098 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:42:15,098 INFO  org.example.Main - Choose:
+2026-01-27 18:42:17,592 INFO  org.example.controller.PasswordController - Enter master password:
+2026-01-27 18:42:23,877 INFO  org.example.controller.PasswordController - 36 | fb | sai | Sai@1234
+2026-01-27 18:42:23,877 INFO  org.example.controller.PasswordController - 37 | insta | sai | Sai@1234
+2026-01-27 18:42:23,877 INFO  org.example.controller.PasswordController - 38 | snap | sai | Sai@1234
+2026-01-27 18:42:23,877 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:42:23,878 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:42:23,878 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:42:23,878 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:42:23,878 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:42:23,878 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:42:23,878 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:42:23,878 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:42:23,878 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:42:23,878 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:42:23,878 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:42:23,878 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:42:23,878 INFO  org.example.Main - Choose:
+2026-01-27 18:42:29,962 INFO  org.example.controller.PasswordController - Search account:
+2026-01-27 18:42:32,043 INFO  org.example.controller.PasswordController - fb | sai | Sai@1234
+2026-01-27 18:42:32,043 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:42:32,043 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:42:32,043 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:42:32,043 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:42:32,044 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:42:32,044 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:42:32,044 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:42:32,044 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:42:32,044 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:42:32,044 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:42:32,044 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:42:32,044 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:42:32,044 INFO  org.example.Main - Choose:
+2026-01-27 18:42:36,488 INFO  org.example.Main - Password ID:
+2026-01-27 18:42:44,797 INFO  org.example.controller.PasswordController - === Update Password ===
+2026-01-27 18:42:44,798 INFO  org.example.controller.PasswordController - New Password:
+2026-01-27 18:43:06,482 INFO  org.example.controller.PasswordController - Password updated.
+2026-01-27 18:43:06,483 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:43:06,483 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:43:06,483 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:43:06,483 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:43:06,483 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:43:06,483 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:43:06,483 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:43:06,483 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:43:06,483 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:43:06,483 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:43:06,483 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:43:06,483 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:43:06,484 INFO  org.example.Main - Choose:
+2026-01-27 18:43:34,078 INFO  org.example.Main - Password ID:
+2026-01-27 18:43:45,733 INFO  org.example.controller.PasswordController - Password deleted.
+2026-01-27 18:43:45,734 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:43:45,734 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:43:45,734 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:43:45,734 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:43:45,734 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:43:45,734 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:43:45,734 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:43:45,734 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:43:45,734 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:43:45,734 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:43:45,734 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:43:45,734 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:43:45,735 INFO  org.example.Main - Choose:
+2026-01-27 18:43:58,121 INFO  org.example.controller.SecurityController - === Setup Security Questions ===
+2026-01-27 18:43:58,147 INFO  org.example.controller.SecurityController - What is your birth city?
+2026-01-27 18:44:01,177 INFO  org.example.controller.SecurityController - What is your favourite color?
+2026-01-27 18:44:03,489 INFO  org.example.controller.SecurityController - What is your mother's maiden name?
+2026-01-27 18:44:07,043 INFO  org.example.controller.SecurityController - What is your pet name?
+2026-01-27 18:44:14,296 INFO  org.example.controller.SecurityController - What was the name of your first school?
+2026-01-27 18:44:30,954 INFO  org.example.controller.SecurityController - Security questions updated.
+2026-01-27 18:44:30,954 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:44:30,954 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:44:30,954 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:44:30,954 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:44:30,955 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:44:30,955 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:44:30,955 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:44:30,955 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:44:30,956 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:44:30,956 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:44:30,956 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:44:30,956 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:44:30,956 INFO  org.example.Main - Choose:
+2026-01-27 18:44:40,239 INFO  org.example.controller.ActivityLogController - === ACTIVITY LOG ===
+2026-01-27 18:44:40,272 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | snap | 2026-01-27 18:42:15.0
+2026-01-27 18:44:40,272 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | insta | 2026-01-27 18:41:59.0
+2026-01-27 18:44:40,272 INFO  org.example.controller.ActivityLogController - ADD_PASSWORD | fb | 2026-01-27 18:41:43.0
+2026-01-27 18:44:40,272 INFO  org.example.controller.ActivityLogController - REGISTER | New user registered | 2026-01-27 18:41:06.0
+2026-01-27 18:44:40,272 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:44:40,272 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:44:40,272 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:44:40,272 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:44:40,272 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:44:40,272 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:44:40,272 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:44:40,273 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:44:40,273 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:44:40,273 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:44:40,273 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:44:40,273 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:44:40,273 INFO  org.example.Main - Choose:
+2026-01-27 18:44:45,098 INFO  org.example.controller.LoginHistoryController - === LOGIN HISTORY ===
+2026-01-27 18:44:45,121 INFO  org.example.controller.LoginHistoryController - SUCCESS | 2026-01-27 18:41:22.0 | 127.0.0.1
+2026-01-27 18:44:45,121 INFO  org.example.Main - === WELCOME sai ===
+2026-01-27 18:44:45,121 INFO  org.example.Main - 1. Add Password
+2026-01-27 18:44:45,122 INFO  org.example.Main - 2. View Passwords
+2026-01-27 18:44:45,122 INFO  org.example.Main - 3. Search Password
+2026-01-27 18:44:45,122 INFO  org.example.Main - 4. Update Password
+2026-01-27 18:44:45,122 INFO  org.example.Main - 5. Delete Password
+2026-01-27 18:44:45,122 INFO  org.example.Main - 6. Update Profile
+2026-01-27 18:44:45,122 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-27 18:44:45,122 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-27 18:44:45,122 INFO  org.example.Main - 9. View Activity Log
+2026-01-27 18:44:45,122 INFO  org.example.Main - 10. View Login History
+2026-01-27 18:44:45,122 INFO  org.example.Main - 11. Log Out
+2026-01-27 18:44:45,123 INFO  org.example.Main - Choose:
+2026-01-27 18:44:52,799 INFO  org.example.controller.AuthController - Logged out successfully.
+2026-01-27 18:44:52,799 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 18:44:52,800 INFO  org.example.Main - 1. Register
+2026-01-27 18:44:52,800 INFO  org.example.Main - 2. Login
+2026-01-27 18:44:52,800 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 18:44:52,800 INFO  org.example.Main - 0. Exit
+2026-01-27 18:44:52,800 INFO  org.example.Main - Choose:
+2026-01-27 18:44:55,570 INFO  org.example.controller.SecurityController - === Account Recovery ===
+2026-01-27 18:44:55,571 INFO  org.example.controller.SecurityController - Email:
+2026-01-27 18:45:03,112 INFO  org.example.controller.SecurityController - What is your birth city?
+2026-01-27 18:45:08,246 INFO  org.example.controller.SecurityController - What is your favourite color?
+2026-01-27 18:45:10,581 INFO  org.example.controller.SecurityController - What is your mother's maiden name?
+2026-01-27 18:45:13,342 INFO  org.example.controller.SecurityController - What is your pet name?
+2026-01-27 18:45:15,973 INFO  org.example.controller.SecurityController - What was the name of your first school?
+2026-01-27 18:45:18,575 INFO  org.example.controller.SecurityController - OTP (demo): 741143
+2026-01-27 18:45:18,576 INFO  org.example.controller.SecurityController - Enter OTP:
+2026-01-27 18:45:24,530 INFO  org.example.controller.SecurityController - Enter new password:
+2026-01-27 18:45:30,804 INFO  org.example.controller.SecurityController - Password reset successful.
+2026-01-27 18:45:30,804 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-27 18:45:30,805 INFO  org.example.Main - 1. Register
+2026-01-27 18:45:30,805 INFO  org.example.Main - 2. Login
+2026-01-27 18:45:30,805 INFO  org.example.Main - 3. Forgot Password
+2026-01-27 18:45:30,805 INFO  org.example.Main - 0. Exit
+2026-01-27 18:45:30,805 INFO  org.example.Main - Choose:
+2026-01-28 00:04:29,920 INFO  org.example.Main - Password Manager started
+2026-01-28 00:04:29,926 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-28 00:04:29,926 INFO  org.example.Main - 1. Register
+2026-01-28 00:04:29,926 INFO  org.example.Main - 2. Login
+2026-01-28 00:04:29,926 INFO  org.example.Main - 3. Forgot Password
+2026-01-28 00:04:29,926 INFO  org.example.Main - 0. Exit
+2026-01-28 00:04:29,926 INFO  org.example.Main - Choose:
+2026-01-28 00:04:33,353 INFO  org.example.controller.UserController - === Register ===
+2026-01-28 00:04:33,353 INFO  org.example.controller.UserController - Name:
+2026-01-28 00:04:37,775 INFO  org.example.controller.UserController - Email:
+2026-01-28 00:04:45,235 INFO  org.example.controller.UserController - Master Password:
+2026-01-28 00:04:52,511 WARN  org.example.controller.UserController - Registration failed!
+2026-01-28 00:04:52,511 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-28 00:04:52,511 INFO  org.example.Main - 1. Register
+2026-01-28 00:04:52,511 INFO  org.example.Main - 2. Login
+2026-01-28 00:04:52,511 INFO  org.example.Main - 3. Forgot Password
+2026-01-28 00:04:52,511 INFO  org.example.Main - 0. Exit
+2026-01-28 00:04:52,511 INFO  org.example.Main - Choose:
+2026-01-28 00:05:12,162 INFO  org.example.controller.UserController - === Register ===
+2026-01-28 00:05:12,162 INFO  org.example.controller.UserController - Name:
+2026-01-28 00:05:17,746 INFO  org.example.controller.UserController - Email:
+2026-01-28 00:05:24,272 INFO  org.example.controller.UserController - Master Password:
+2026-01-28 00:05:28,982 INFO  org.example.controller.UserController - Registration successful!
+2026-01-28 00:05:28,988 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-28 00:05:28,988 INFO  org.example.Main - 1. Register
+2026-01-28 00:05:28,988 INFO  org.example.Main - 2. Login
+2026-01-28 00:05:28,988 INFO  org.example.Main - 3. Forgot Password
+2026-01-28 00:05:28,988 INFO  org.example.Main - 0. Exit
+2026-01-28 00:05:28,988 INFO  org.example.Main - Choose:
+2026-01-28 00:05:35,199 INFO  org.example.controller.AuthController - === Login ===
+2026-01-28 00:05:35,199 INFO  org.example.controller.AuthController - Email:
+2026-01-28 00:05:41,206 INFO  org.example.controller.AuthController - Master Password:
+2026-01-28 00:05:46,054 INFO  org.example.controller.AuthController - Login successful!
+2026-01-28 00:05:46,054 INFO  org.example.Main - === WELCOME harin ===
+2026-01-28 00:05:46,054 INFO  org.example.Main - 1. Add Password
+2026-01-28 00:05:46,054 INFO  org.example.Main - 2. View Passwords
+2026-01-28 00:05:46,054 INFO  org.example.Main - 3. Search Password
+2026-01-28 00:05:46,054 INFO  org.example.Main - 4. Update Password
+2026-01-28 00:05:46,054 INFO  org.example.Main - 5. Delete Password
+2026-01-28 00:05:46,054 INFO  org.example.Main - 6. Update Profile
+2026-01-28 00:05:46,054 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-28 00:05:46,054 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-28 00:05:46,054 INFO  org.example.Main - 9. View Activity Log
+2026-01-28 00:05:46,054 INFO  org.example.Main - 10. View Login History
+2026-01-28 00:05:46,059 INFO  org.example.Main - 11. Log Out
+2026-01-28 00:05:46,059 INFO  org.example.Main - Choose:
+2026-01-28 00:05:52,195 INFO  org.example.controller.AuthController - Logged out successfully.
+2026-01-28 00:05:52,195 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-28 00:05:52,195 INFO  org.example.Main - 1. Register
+2026-01-28 00:05:52,195 INFO  org.example.Main - 2. Login
+2026-01-28 00:05:52,195 INFO  org.example.Main - 3. Forgot Password
+2026-01-28 00:05:52,195 INFO  org.example.Main - 0. Exit
+2026-01-28 00:05:52,195 INFO  org.example.Main - Choose:
+2026-01-30 09:43:40,342 INFO  org.example.Main - Password Manager started
+2026-01-30 09:43:40,346 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-30 09:43:40,346 INFO  org.example.Main - 1. Register
+2026-01-30 09:43:40,346 INFO  org.example.Main - 2. Login
+2026-01-30 09:43:40,347 INFO  org.example.Main - 3. Forgot Password
+2026-01-30 09:43:40,347 INFO  org.example.Main - 0. Exit
+2026-01-30 09:43:40,347 INFO  org.example.Main - Choose:
+2026-01-30 09:43:47,686 INFO  org.example.controller.UserController - === Register ===
+2026-01-30 09:43:47,686 INFO  org.example.controller.UserController - Name:
+2026-01-30 09:46:58,067 INFO  org.example.Main - Password Manager started
+2026-01-30 09:46:58,073 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-30 09:47:57,343 INFO  org.example.Main - 1. Register
+2026-01-30 09:47:57,343 INFO  org.example.Main - 2. Login
+2026-01-30 09:47:57,343 INFO  org.example.Main - 3. Forgot Password
+2026-01-30 09:47:57,345 INFO  org.example.Main - 0. Exit
+2026-01-30 09:47:57,345 INFO  org.example.Main - Choose:
+2026-01-30 12:08:53,131 INFO  org.example.Main - Password Manager started
+2026-01-30 12:08:53,137 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-30 12:08:53,137 INFO  org.example.Main - 1. Register
+2026-01-30 12:08:53,137 INFO  org.example.Main - 2. Login
+2026-01-30 12:08:53,138 INFO  org.example.Main - 3. Forgot Password
+2026-01-30 12:08:53,138 INFO  org.example.Main - 0. Exit
+2026-01-30 12:08:53,138 INFO  org.example.Main - Choose:
+2026-01-30 12:09:13,139 INFO  org.example.controller.UserController - === Register ===
+2026-01-30 12:09:13,139 INFO  org.example.controller.UserController - Name:
+2026-01-30 12:09:21,277 INFO  org.example.controller.UserController - Email:
+2026-01-30 12:09:34,409 INFO  org.example.controller.UserController - Master Password:
+2026-01-30 12:09:42,830 INFO  org.example.controller.UserController - Registration successful!
+2026-01-30 12:09:42,830 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-30 12:09:42,830 INFO  org.example.Main - 1. Register
+2026-01-30 12:09:42,830 INFO  org.example.Main - 2. Login
+2026-01-30 12:09:42,830 INFO  org.example.Main - 3. Forgot Password
+2026-01-30 12:09:42,830 INFO  org.example.Main - 0. Exit
+2026-01-30 12:09:42,831 INFO  org.example.Main - Choose:
+2026-01-30 12:10:28,071 INFO  org.example.controller.AuthController - === Login ===
+2026-01-30 12:10:28,072 INFO  org.example.controller.AuthController - Email:
+2026-01-30 12:10:35,128 INFO  org.example.controller.AuthController - Master Password:
+2026-01-30 12:10:40,757 INFO  org.example.controller.AuthController - Login successful!
+2026-01-30 12:10:40,758 INFO  org.example.Main - === WELCOME Harsha ===
+2026-01-30 12:10:40,758 INFO  org.example.Main - 1. Add Password
+2026-01-30 12:10:40,758 INFO  org.example.Main - 2. View Passwords
+2026-01-30 12:10:40,758 INFO  org.example.Main - 3. Search Password
+2026-01-30 12:10:40,758 INFO  org.example.Main - 4. Update Password
+2026-01-30 12:10:40,758 INFO  org.example.Main - 5. Delete Password
+2026-01-30 12:10:40,758 INFO  org.example.Main - 6. Update Profile
+2026-01-30 12:10:40,758 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-30 12:10:40,759 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-30 12:10:40,759 INFO  org.example.Main - 9. View Activity Log
+2026-01-30 12:10:40,759 INFO  org.example.Main - 10. View Login History
+2026-01-30 12:10:40,759 INFO  org.example.Main - 11. Log Out
+2026-01-30 12:10:40,759 INFO  org.example.Main - Choose:
+2026-01-30 12:31:51,708 INFO  org.example.controller.SecurityController - === Setup Security Questions ===
+2026-01-30 12:31:51,787 INFO  org.example.controller.SecurityController - What is your birth city?
+2026-01-30 12:31:56,519 INFO  org.example.controller.SecurityController - What is your favourite color?
+2026-01-30 12:32:00,960 INFO  org.example.controller.SecurityController - What is your mother's maiden name?
+2026-01-30 12:32:07,787 INFO  org.example.controller.SecurityController - What is your pet name?
+2026-01-30 12:32:13,619 INFO  org.example.controller.SecurityController - What was the name of your first school?
+2026-01-30 12:32:21,669 INFO  org.example.controller.SecurityController - Security questions updated.
+2026-01-30 12:32:21,669 INFO  org.example.Main - === WELCOME Harsha ===
+2026-01-30 12:32:21,669 INFO  org.example.Main - 1. Add Password
+2026-01-30 12:32:21,669 INFO  org.example.Main - 2. View Passwords
+2026-01-30 12:32:21,669 INFO  org.example.Main - 3. Search Password
+2026-01-30 12:32:21,669 INFO  org.example.Main - 4. Update Password
+2026-01-30 12:32:21,669 INFO  org.example.Main - 5. Delete Password
+2026-01-30 12:32:21,669 INFO  org.example.Main - 6. Update Profile
+2026-01-30 12:32:21,669 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-30 12:32:21,669 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-30 12:32:21,669 INFO  org.example.Main - 9. View Activity Log
+2026-01-30 12:32:21,669 INFO  org.example.Main - 10. View Login History
+2026-01-30 12:32:21,669 INFO  org.example.Main - 11. Log Out
+2026-01-30 12:32:21,669 INFO  org.example.Main - Choose:
+2026-01-30 12:32:29,578 INFO  org.example.controller.AuthController - Logged out successfully.
+2026-01-30 12:32:29,578 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-30 12:32:29,578 INFO  org.example.Main - 1. Register
+2026-01-30 12:32:29,578 INFO  org.example.Main - 2. Login
+2026-01-30 12:32:29,578 INFO  org.example.Main - 3. Forgot Password
+2026-01-30 12:32:29,578 INFO  org.example.Main - 0. Exit
+2026-01-30 12:32:29,578 INFO  org.example.Main - Choose:
+2026-01-30 12:32:32,897 INFO  org.example.controller.SecurityController - === Account Recovery ===
+2026-01-30 12:32:32,899 INFO  org.example.controller.SecurityController - Email:
+2026-01-30 12:32:50,107 INFO  org.example.controller.SecurityController - What is your birth city?
+2026-01-30 12:32:53,670 INFO  org.example.controller.SecurityController - What is your favourite color?
+2026-01-30 12:32:57,275 INFO  org.example.controller.SecurityController - What is your mother's maiden name?
+2026-01-30 12:33:00,485 INFO  org.example.controller.SecurityController - What is your pet name?
+2026-01-30 12:33:03,637 INFO  org.example.controller.SecurityController - What was the name of your first school?
+2026-01-30 12:33:07,074 INFO  org.example.controller.SecurityController - OTP (demo): 126389
+2026-01-30 12:33:07,075 INFO  org.example.controller.SecurityController - Enter OTP:
+2026-01-30 12:33:14,337 INFO  org.example.controller.SecurityController - Enter new password:
+2026-01-30 12:33:21,259 INFO  org.example.controller.SecurityController - Password reset successful.
+2026-01-30 12:33:21,259 INFO  org.example.Main - === PASSWORD MANAGER ===
+2026-01-30 12:33:21,259 INFO  org.example.Main - 1. Register
+2026-01-30 12:33:21,259 INFO  org.example.Main - 2. Login
+2026-01-30 12:33:21,259 INFO  org.example.Main - 3. Forgot Password
+2026-01-30 12:33:21,259 INFO  org.example.Main - 0. Exit
+2026-01-30 12:33:21,259 INFO  org.example.Main - Choose:
+2026-01-30 12:33:26,229 INFO  org.example.controller.AuthController - === Login ===
+2026-01-30 12:33:26,229 INFO  org.example.controller.AuthController - Email:
+2026-01-30 12:33:33,576 INFO  org.example.controller.AuthController - Master Password:
+2026-01-30 12:33:40,332 INFO  org.example.controller.AuthController - Login successful!
+2026-01-30 12:33:40,332 INFO  org.example.Main - === WELCOME Harsha ===
+2026-01-30 12:33:40,332 INFO  org.example.Main - 1. Add Password
+2026-01-30 12:33:40,332 INFO  org.example.Main - 2. View Passwords
+2026-01-30 12:33:40,332 INFO  org.example.Main - 3. Search Password
+2026-01-30 12:33:40,332 INFO  org.example.Main - 4. Update Password
+2026-01-30 12:33:40,332 INFO  org.example.Main - 5. Delete Password
+2026-01-30 12:33:40,332 INFO  org.example.Main - 6. Update Profile
+2026-01-30 12:33:40,332 INFO  org.example.Main - 7. Setup Security Questions
+2026-01-30 12:33:40,332 INFO  org.example.Main - 8. Generate Verification Code
+2026-01-30 12:33:40,332 INFO  org.example.Main - 9. View Activity Log
+2026-01-30 12:33:40,332 INFO  org.example.Main - 10. View Login History
+2026-01-30 12:33:40,332 INFO  org.example.Main - 11. Log Out
+2026-01-30 12:33:40,332 INFO  org.example.Main - Choose:
